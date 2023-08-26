@@ -68,9 +68,8 @@
           <h2 class="fw-bold">Contact Us</h2>
           <p>We would love to hear from you! If you have any questions or inquiries about Athena AI, please feel free to reach out to us using the contact information below.</p>
           <ul class="list-unstyled">
-            <li>Email: info@athenai.com</li>
-            <li>Phone: +1 (123) 456-7890</li>
-            <li>Address: 123 Main St, City, Country</li>
+            <li>Email: or4cl3ai@gmail.com</li>
+           
           </ul>
         </div>
         <div class="col-lg-6">
